@@ -2,10 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 
   <title><![CDATA[clh.io]]></title>
-  <link href="http://codyhanson.github.io/atom.xml" rel="self"/>
-  <link href="http://codyhanson.github.io/"/>
-  <updated>2013-04-21T08:17:26-06:00</updated>
-  <id>http://codyhanson.github.io/</id>
+  <link href="http://clh.io/atom.xml" rel="self"/>
+  <link href="http://clh.io/"/>
+  <updated>2013-04-22T22:58:54-06:00</updated>
+  <id>http://clh.io/</id>
   <author>
     <name><![CDATA[Cody Hanson]]></name>
     
@@ -14,11 +14,19 @@
 
   
   <entry>
-    <title type="html"><![CDATA[testing 123]]></title>
-    <link href="http://codyhanson.github.io/blog/2013/04/18/testing-123/"/>
-    <updated>2013-04-18T16:12:00-06:00</updated>
-    <id>http://codyhanson.github.io/blog/2013/04/18/testing-123</id>
-    <content type="html"><![CDATA[<p>Testing on how to post using Octopress</p>
+    <title type="html"><![CDATA[Lets give it a shot]]></title>
+    <link href="http://clh.io/blog/2013/04/22/lets-give-it-a-shot/"/>
+    <updated>2013-04-22T22:29:00-06:00</updated>
+    <id>http://clh.io/blog/2013/04/22/lets-give-it-a-shot</id>
+    <content type="html"><![CDATA[<p>So here I am with this piece of technology called a website in 2013. I figured it was high time that I finally got one of my own. While I haven&#8217;t traditionally been a website builder, I&#8217;m going to give it a shot as a way of expanding my horizons and learning some new ways of doing things.</p>
+
+<p>I promise to try to keep it relatively up to date, and to try to keep it from looking horrible. Normally I just work on the machinery that goes under the hood, and nobody ever has to look at it, so this will be a new fun challenge for me. I will post thoughts about code, the industry, graduate school, and other types of relevant topics.
+It might take a bit to get it all setup the way that I want, but we&#8217;ll see how it goes.</p>
+
+<p>Thanks for visiting, and I hope you come back! (but if this gets too popular, I might have to start paying for DNS)</p>
+
+<p>Cheers,
+CLH</p>
 ]]></content>
   </entry>
   

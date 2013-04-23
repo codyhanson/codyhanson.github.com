@@ -1,19 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>
     <url>
-        <loc>http://codyhanson.github.io/blog/2013/04/18/testing-123/</loc>
+        <loc>http://clh.io/blog/2013/04/22/lets-give-it-a-shot/</loc>
+        <lastmod>2013-04-22T22:36:18-06:00</lastmod>
+    </url>
+    <url>
+        <loc>http://clh.io/blog/archives/</loc>
+        <lastmod>2013-04-22T22:36:18-06:00</lastmod>
+    </url>
+    <url>
+        <loc>http://clh.io/robots.txt</loc>
         <lastmod>2013-04-18T21:38:29-06:00</lastmod>
     </url>
     <url>
-        <loc>http://codyhanson.github.io/blog/archives/</loc>
-        <lastmod>2013-04-18T21:38:29-06:00</lastmod>
+        <loc>http://clh.io/</loc>
+        <lastmod>2013-04-22T22:36:18-06:00</lastmod>
     </url>
     <url>
-        <loc>http://codyhanson.github.io/robots.txt</loc>
-        <lastmod>2013-04-18T21:38:29-06:00</lastmod>
-    </url>
-    <url>
-        <loc>http://codyhanson.github.io/</loc>
-        <lastmod>2013-04-18T21:38:29-06:00</lastmod>
+        <loc>http://clh.io/about/</loc>
+        <lastmod>2013-04-22T22:52:41-06:00</lastmod>
     </url>
 </urlset>
