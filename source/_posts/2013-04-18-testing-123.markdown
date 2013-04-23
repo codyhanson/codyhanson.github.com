@@ -1,8 +1,0 @@
----
-layout: post
-title: "testing 123"
-date: 2013-04-18 16:12
-comments: 
-categories: 
----
-Testing on how to post using Octopress

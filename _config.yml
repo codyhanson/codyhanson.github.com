@@ -2,7 +2,7 @@
 #      Main Configs       #
 # ----------------------- #
 
-url: http://codyhanson.github.io
+url: http://clh.io
 title: clh.io
 subtitle: Cody on the Web
 author: Cody Hanson
@@ -59,7 +59,7 @@ default_asides: [asides/recent_posts.html, asides/github.html, asides/delicious.
 
 # Github repositories
 github_user: codyhanson
-github_repo_count: 0
+github_repo_count: 4
 github_show_profile_link: true
 github_skip_forks: true
 
@@ -68,7 +68,7 @@ gravatar_email: codyhanson50@gmail.com
 
 # Twitter
 twitter_user:
-twitter_tweet_button: true
+twitter_tweet_button: false
 
 # Google +1
 google_plus_one: false
