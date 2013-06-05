@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+  <title><![CDATA[Category: networking | clh.io]]></title>
+  <link href="http://clh.io/blog/categories/networking/atom.xml" rel="self"/>
+  <link href="http://clh.io/"/>
+  <updated>2013-06-04T22:25:52-06:00</updated>
+  <id>http://clh.io/</id>
+  <author>
+    <name><![CDATA[Cody Hanson]]></name>
+    
+  </author>
+  <generator uri="http://octopress.org/">Octopress</generator>
+
+  
+  <entry>
+    <title type="html"><![CDATA[ifconfig.me]]></title>
+    <link href="http://clh.io/blog/2013/06/04/ifconfig-dot-me/"/>
+    <updated>2013-06-04T22:10:00-06:00</updated>
+    <id>http://clh.io/blog/2013/06/04/ifconfig-dot-me</id>
+    <content type="html"><![CDATA[<p>I recently was shown a pretty handy website that is useful for determining your public IP address, even if you are on the command line. The URL to hit is <a href="http://ifconfig.me/" title="Ifconfig.me">ifconfig.me</a>.
+Just hit the URL with <a href="http://curl.haxx.se/">curl</a> or some other URL tool and you'll get back your publicly routeable IP address in dotted decimal notation, no HTML to wade through.</p>
+
+<pre><code>$ curl ifconfig.me
+123.123.123.123     #your public IP shows up here. Sorry to whoever owns 123.123.123.123
+</code></pre>
+
+<p>More of the ifconfig.me command line interface can be found on their website.
+Thanks to <a href="http://patrickmosca.com/">Patrick Mosca</a> for the tip.</p>
+]]></content>
+  </entry>
+  
+</feed>
