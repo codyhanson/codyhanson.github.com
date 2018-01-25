@@ -1,0 +1,6 @@
+baseURL = "http://clh.io/"
+languageCode = "en-us"
+title = "Cody Hanson | clh.io"
+theme = "hugo-universal-theme"
+style = "red"
+googleAnalytics = "UA-XXXXX-X"
