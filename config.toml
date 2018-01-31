@@ -1,5 +1,6 @@
 baseURL = "http://clh.io/"
 languageCode = "en-us"
+defaultContentLanguage = "en-us"
 title = "Cody Hanson | clh.io"
 theme = "hugo-tranquilpeak-theme"
 googleAnalytics = "UA-113098023-1"
@@ -15,7 +16,7 @@ googleAnalytics = "UA-113098023-1"
 
 [author]
   name = "Cody Hanson"
-  bio = "Super bio with markdown support **COOL**"
+  bio = "Father, Engineer, Book Reader, Hiker, Biker, Yogi, Man standing out by the grill during a blizzard"
   job = "Software Engineer"
   location = "Colorado"
   # Your Gravatar email. Overwrite `author.picture` everywhere in the blog
@@ -23,10 +24,6 @@ googleAnalytics = "UA-113098023-1"
   # Your profile picture
   # Overwritten by your gravatar image if `author.gravatarEmail` is filled
   picture = "https://cdn1.iconfinder.com/data/icons/ninja-things-1/1772/ninja-simple-512.png"
-  # Your Twitter username without the @. E.g : thibaudlepretre
-  # twitter = "thibaudlepretre"
-  # Your google plus profile id. E.g : +ThibaudLepretre or 114625208755123718311
-  # googlePlus = "+ThibaudLepretre"
 
 
 
@@ -69,6 +66,13 @@ googleAnalytics = "UA-113098023-1"
     pre = "<i class=\"sidebar-button-icon fa fa-lg fa-github\"></i>"
     url = "https://github.com/codyhanson"
 
+  [[menu.links]]
+    weight = 1
+    identifier = "linkedin"
+    name = "LinkedIn"
+    pre = "<i class=\"sidebar-button-icon fa fa-lg fa-linkedin\"></i>"
+    url = "http://www.linkedin.com/in/codylhanson"
+
   [[menu.misc]]
     weight = 1
     identifier = "rss"
@@ -81,10 +85,10 @@ googleAnalytics = "UA-113098023-1"
     # You must use date format used by Go Time package https://golang.org/pkg/time/
     # Months (not work with short month like "jan", "feb", etc) are translated if translation exists on i18n folders
     # Default format is: January 2, 2006
-    # dateFormat = "2 January 2006"
+    dateFormat = "2 January 2006"
 
     # Global keywords configuration. Following keywords will be add to every pages
-    # keywords = ["development", "next-gen"]
+    keywords = ["development", "software"]
 
     # Syntax highlighter, possible choice between: "highlight.js" (recommanded) and "prism.js" (experimental)
     # You can comment it to disable syntax highlighting
@@ -100,7 +104,6 @@ googleAnalytics = "UA-113098023-1"
     description = "Cody Hanson's personal website @ clh.io"
 
 
-    keywords = ["development", "software"]
 
     # Customization
     # Define the behavior of the sidebar
@@ -125,7 +128,7 @@ googleAnalytics = "UA-113098023-1"
     # Current image is on AWS S3 and delivered by AWS CloudFront.
     # Otherwise put your image in folder `static/_images/` (development)  or in `source/assets/images/` if you can't or don't want to build the theme,
     # and use relative url : `your-image.png`
-    coverImage = "augustinergarten.JPG"
+    coverImage = "augustinergarten-blurred.jpg"
 
     # Display an image gallery at the end of a post which have photos variables (false: disabled, true: enabled)
     imageGallery = true
