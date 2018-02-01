@@ -1,7 +1,7 @@
 baseURL = "http://clh.io/"
 languageCode = "en-us"
 defaultContentLanguage = "en-us"
-title = "Cody Hanson | clh.io"
+title = "clh.io"
 theme = "hugo-tranquilpeak-theme-custom"
 googleAnalytics = "UA-113098023-1"
 
