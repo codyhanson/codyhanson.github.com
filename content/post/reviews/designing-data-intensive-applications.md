@@ -9,3 +9,5 @@ thumbnailImagePosition: "left"
 coverImage: /images/data-intensive-cover.jpg
 ---
 
+I found this book to be a must-read. 
+Full review and commentary coming soon.

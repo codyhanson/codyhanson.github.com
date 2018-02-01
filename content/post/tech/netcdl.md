@@ -2,8 +2,10 @@
 title: "The Network Certification Description Language"
 date: 2018-01-28
 draft: true
+thumbnailImagePosition: "left"
+thumbnailImage: /images/fluke-fiber-thumb.jpg
+coverImage: /images/fluke-fiber.jpg
 ---
 
-## hello
+Post Coming Soon. Until then, see [netcdl.org](http://netcdl.org).
 
-this is crazy 
