@@ -1,7 +1,7 @@
 ---
 title: "Desert Solitaire"
 date: 2018-01-30
-draft: true
+draft: false 
 categories:
 - reviews 
 tags:

@@ -1,7 +1,7 @@
 ---
 title: "Designing Data Intensive Applications"
 date: 2018-01-28
-draft: true
+draft: false
 tags: ["database", "book review", "distributed systems"]
 categories: ["reviews"]
 thumbnailImage: /images/data-intensive-book-cover.png

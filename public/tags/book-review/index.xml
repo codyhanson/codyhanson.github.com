@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Book Review on Cody Hanson | clh.io</title>
+    <link>http://clh.io/tags/book-review/</link>
+    <description>Recent content in Book Review on Cody Hanson | clh.io</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 28 Jan 2018 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="http://clh.io/tags/book-review/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Designing Data Intensive Applications</title>
+      <link>http://clh.io/2018/01/designing-data-intensive-applications/</link>
+      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>http://clh.io/2018/01/designing-data-intensive-applications/</guid>
+      <description>I found this book to be a must-read. Full review and commentary coming soon.</description>
+    </item>
+    
+  </channel>
+</rss>
