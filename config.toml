@@ -16,7 +16,7 @@ googleAnalytics = "UA-113098023-1"
 
 [author]
   name = "Cody Hanson"
-  bio = "Father, Engineer, Book Reader, Hiker, Biker, Yogi, Cooking nerd. [cody@clh.io](mailto:cody@clh.io)"
+  bio = "Father, Engineer, Book Reader, Hiker, Biker, Yogi, Cooking Geek. [cody@clh.io](mailto:cody@clh.io)"
   job = "Software Engineer"
   location = "Colorado"
   # Your Gravatar email. Overwrite `author.picture` everywhere in the blog
