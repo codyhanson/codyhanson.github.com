@@ -36,7 +36,10 @@
       <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
       
       <guid>http://clh.io/2018/01/the-network-certification-description-language/</guid>
-      <description>Post Coming Soon. Until then, see netcdl.org.</description>
+      <description>Several years ago while driving through Nebraska in the middle of the night, a curious idea struck me.
+&amp;ldquo;We have systematic testing for software, and for hardware, but why not for networking?&amp;rdquo;
+Lucky for me, I was also searching for a thesis topic at the time.
+Most networks are carefully hand tuned and watched over by experienced network engineers and IT personnel. Unfortunately this leaves them available to human error, configuration mistakes, or rot from &amp;ldquo;moves, adds, and changes&amp;rdquo;.</description>
     </item>
     
   </channel>
