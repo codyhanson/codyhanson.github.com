@@ -14,7 +14,7 @@ Several years ago while driving through  Nebraska in the middle of the night, a 
 Lucky for me, I was also searching for a thesis topic at the time.
 
 Most networks are carefully hand tuned and watched over by experienced network
-engineers and IT personnel. Unfortunately this leaves them available to human error, configuration mistakes,
+engineers and IT personnel. Unfortunately this leaves them vulnerable to human error, configuration mistakes,
 or rot from "moves, adds, and changes". Subnets evolve, routing grows more complex, cables get unplugged. 
 
 Can DHCP clients on that particular subnet reach the internal network as well as the internet? 
@@ -42,9 +42,9 @@ In other words, I had seen the best verification ideas of the hardware and softw
 network testing, and the real challenges of keeping a network running in top shape.
 
 While designing and thinking through the concept, I was inspired by technologies such as [Cucumber](https://cucumber.io/),
-[Verilog](http://www.verilog.com/). Cucumber is an expressive, plain english way of specifying software tests.
+and [Verilog](http://www.verilog.com/). Cucumber is an expressive, plain english method of specifying software tests.
 Verilog is powerful and declarative, describing precisely how you want your circuit to behave, with details of implementation
-being sorted out by synthesis software.
+being sorted out later by synthesis software.
 
 The NETCDL Language declares how your network should behave, simply and easily. 
 And you don't even have to hack together a Bash script or Perl program to tickle your network.
