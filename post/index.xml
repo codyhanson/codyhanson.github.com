@@ -6,20 +6,10 @@
     <description>Recent content in Posts on clh.io</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 30 Jan 2018 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 28 Jan 2018 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="http://clh.io/post/index.xml" rel="self" type="application/rss+xml" />
     
-    
-    <item>
-      <title>Desert Solitaire</title>
-      <link>http://clh.io/2018/01/desert-solitaire/</link>
-      <pubDate>Tue, 30 Jan 2018 00:00:00 +0000</pubDate>
-      
-      <guid>http://clh.io/2018/01/desert-solitaire/</guid>
-      <description>&lt;p&gt;Coming Soon
-&lt;/p&gt;</description>
-    </item>
     
     <item>
       <title>Designing Data Intensive Applications</title>
@@ -27,7 +17,10 @@
       <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
       
       <guid>http://clh.io/2018/01/designing-data-intensive-applications/</guid>
-      <description>I found this book to be a must-read. Full review and commentary coming soon.</description>
+      <description>&lt;p&gt;Martin Kleppmann&amp;rsquo;s &lt;a href=&#34;http://dataintensive.net/&#34;&gt;Designing Data Intensive Applications&lt;/a&gt; is sure to have you
+quietly applauding on your couch, if your mind works anything the same as mine does
+(namely, assuming that everything that can go wrong will).
+&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -39,7 +32,7 @@
       <description>Several years ago while driving through Nebraska in the middle of the night, a curious idea struck me.
 &amp;ldquo;We have systematic testing for software, and for hardware, but why not for networking?&amp;rdquo;
 Lucky for me, I was also searching for a thesis topic at the time.
-Most networks are carefully hand tuned and watched over by experienced network engineers and IT personnel. Unfortunately this leaves them available to human error, configuration mistakes, or rot from &amp;ldquo;moves, adds, and changes&amp;rdquo;.</description>
+Most networks are carefully hand tuned and watched over by experienced network engineers and IT personnel. Unfortunately this leaves them vulnerable to human error, configuration mistakes, or rot from &amp;ldquo;moves, adds, and changes&amp;rdquo;.</description>
     </item>
     
   </channel>
