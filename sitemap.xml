@@ -3,6 +3,11 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>http://clh.io/2018/03/idempotency-and-patterns-for-mongodb/</loc>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
+  </url>
+  
+  <url>
     <loc>http://clh.io/2018/01/designing-data-intensive-applications/</loc>
     <lastmod>2018-01-28T00:00:00+00:00</lastmod>
   </url>
@@ -30,7 +35,7 @@
   
   <url>
     <loc>http://clh.io/tags/database/</loc>
-    <lastmod>2018-01-28T00:00:00+00:00</lastmod>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
     <priority>0</priority>
   </url>
   
@@ -42,7 +47,7 @@
   
   <url>
     <loc>http://clh.io/post/</loc>
-    <lastmod>2018-01-28T00:00:00+00:00</lastmod>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
     <priority>0</priority>
   </url>
   
@@ -59,8 +64,20 @@
   </url>
   
   <url>
+    <loc>http://clh.io/categories/tech/</loc>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>http://clh.io/tags/tech/</loc>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>http://clh.io/</loc>
-    <lastmod>2018-01-28T00:00:00+00:00</lastmod>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
     <priority>0</priority>
   </url>
   
