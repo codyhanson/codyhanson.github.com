@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tech on clh.io</title>
+    <link>http://clh.io/tags/tech/</link>
+    <description>Recent content in Tech on clh.io</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 19 Mar 2018 09:17:39 -0600</lastBuildDate>
+    
+	<atom:link href="http://clh.io/tags/tech/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Idempotency and Patterns for MongoDB</title>
+      <link>http://clh.io/2018/03/idempotency-and-patterns-for-mongodb/</link>
+      <pubDate>Mon, 19 Mar 2018 09:17:39 -0600</pubDate>
+      
+      <guid>http://clh.io/2018/03/idempotency-and-patterns-for-mongodb/</guid>
+      <description>&lt;p&gt;Idempotency is one of my favorite things in all of computing.
+It&amp;rsquo;s kind of like a warm safety blanket that assures you that
+&amp;ldquo;If at first you don&amp;rsquo;t succeed, try, try, try again&amp;rdquo;.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
