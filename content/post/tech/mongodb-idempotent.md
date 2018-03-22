@@ -84,7 +84,7 @@ Let's rerun the example with functions designed to be idempotent.
 ![oh shit](/images/celery-man.gif "I'm ok")
 
 
-Idempotent retries are far more elegent than trying to write your own
+Idempotent retrys are far more elegant than trying to write your own
 "roll back" code, when your database doesn't support it. 
 
 ## Upserting
