@@ -1,7 +1,7 @@
 baseURL = "http://clh.io/"
 languageCode = "en-us"
 defaultContentLanguage = "en-us"
-title = "clh.io"
+title = "CLH Consulting LLC - Cody Hanson"
 theme = "hugo-tranquilpeak-theme-custom"
 googleAnalytics = "UA-113098023-1"
 
@@ -17,7 +17,7 @@ googleAnalytics = "UA-113098023-1"
 [author]
   name = "Cody Hanson"
   bio = "Father, Engineer, Book Reader, Hiker, Biker, Yogi, Cooking Geek. [cody@clh.io](mailto:cody@clh.io)"
-  job = "Software Engineer"
+  job = "Freelance Software Engineer at CLH Consulting LLC"
   location = "Colorado"
   # Your Gravatar email. Overwrite `author.picture` everywhere in the blog
   gravatarEmail = "cody@clh.io"
