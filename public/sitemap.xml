@@ -29,6 +29,12 @@
   </url>
   
   <url>
+    <loc>http://clh.io/</loc>
+    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>http://clh.io/categories/</loc>
     <priority>0</priority>
   </url>
@@ -71,12 +77,6 @@
   
   <url>
     <loc>http://clh.io/categories/tech/</loc>
-    <lastmod>2018-03-19T09:17:39-06:00</lastmod>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>http://clh.io/</loc>
     <lastmod>2018-03-19T09:17:39-06:00</lastmod>
     <priority>0</priority>
   </url>
