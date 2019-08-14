@@ -21,7 +21,7 @@
     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="generator" content="Hugo 0.32-DEV with theme Tranquilpeak 0.4.3-BETA">
+    <meta name="generator" content="Hugo 0.56.3 with theme Tranquilpeak 0.4.3-BETA">
     <title>Idempotency and Patterns for MongoDB</title>
     <meta name="author" content="Cody Hanson">
     <meta name="keywords" content="tech, mongodb, database, idempotency, development, software">
@@ -32,14 +32,10 @@
     
     <meta name="description" content="Idempotency is one of my favorite things in all of computing.
 It&rsquo;s kind of like a warm safety blanket that assures you that
-&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.
-
-">
+&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.">
     <meta property="og:description" content="Idempotency is one of my favorite things in all of computing.
 It&rsquo;s kind of like a warm safety blanket that assures you that
-&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.
-
-">
+&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.">
     <meta property="og:type" content="blog">
     <meta property="og:title" content="Idempotency and Patterns for MongoDB">
     <meta property="og:url" content="/2018/03/idempotency-and-patterns-for-mongodb/">
@@ -48,9 +44,7 @@ It&rsquo;s kind of like a warm safety blanket that assures you that
     <meta name="twitter:title" content="CLH Consulting LLC - Cody Hanson">
     <meta name="twitter:description" content="Idempotency is one of my favorite things in all of computing.
 It&rsquo;s kind of like a warm safety blanket that assures you that
-&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.
-
-">
+&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.">
     
     
 
@@ -83,14 +77,17 @@ It&rsquo;s kind of like a warm safety blanket that assures you that
 
     
       
-<script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-ga('create', 'UA-113098023-1', 'auto');
-ga('send', 'pageview');
+<script type="application/javascript">
+var doNotTrack = false;
+if (!doNotTrack) {
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+	ga('create', 'UA-113098023-1', 'auto');
+	
+	ga('send', 'pageview');
+}
 </script>
 
     
@@ -282,8 +279,6 @@ ga('send', 'pageview');
               <p>Idempotency is one of my favorite things in all of computing.
 It&rsquo;s kind of like a warm safety blanket that assures you that
 &ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.</p>
-
-<p></p>
 
 <p>In Computer Science an <a href="https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning">idempotent operation</a> is one that can
 be repeated safely without changing state within a system.
@@ -517,7 +512,7 @@ later, if your application can tolerate eventual consistency.</p>
         </article>
         <footer id="footer" class="main-content-wrap">
   <span class="copyrights">
-    &copy; 2018 Cody Hanson. All Rights Reserved
+    &copy; 2019 Cody Hanson. All Rights Reserved
   </span>
 </footer>
 
@@ -675,9 +670,7 @@ later, if your application can tolerate eventual consistency.</p>
               </span>
               <div class="media-content hide-xs font-merryweather"><p>Idempotency is one of my favorite things in all of computing.
 It&rsquo;s kind of like a warm safety blanket that assures you that
-&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.</p>
-
-<p></p></div>
+&ldquo;If at first you don&rsquo;t succeed, try, try, try again&rdquo;.</p></div>
             </div>
             <div style="clear:both;"></div>
             <hr>
@@ -696,8 +689,7 @@ It&rsquo;s kind of like a warm safety blanket that assures you that
               </span>
               <div class="media-content hide-xs font-merryweather"><p>Martin Kleppmann&rsquo;s <a href="http://dataintensive.net/">Designing Data Intensive Applications</a> is sure to have you
 quietly applauding on your couch, if your mind works anything the same as mine does
-(namely, assuming that everything that can go wrong will).
-</p></div>
+(namely, assuming that everything that can go wrong will).</p></div>
             </div>
             <div style="clear:both;"></div>
             <hr>

@@ -6,22 +6,13 @@
     <description>Recent content in Tags on CLH Consulting LLC - Cody Hanson</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 28 Jan 2018 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 19 Mar 2018 09:17:39 -0600</lastBuildDate>
     
 	<atom:link href="http://clh.io/tags/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
-      <title>Book Review</title>
-      <link>http://clh.io/tags/book-review/</link>
-      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
-      
-      <guid>http://clh.io/tags/book-review/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Database</title>
+      <title>database</title>
       <link>http://clh.io/tags/database/</link>
       <pubDate>Mon, 19 Mar 2018 09:17:39 -0600</pubDate>
       
@@ -30,20 +21,29 @@
     </item>
     
     <item>
-      <title>Distributed Systems</title>
-      <link>http://clh.io/tags/distributed-systems/</link>
-      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
-      
-      <guid>http://clh.io/tags/distributed-systems/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Tech</title>
+      <title>tech</title>
       <link>http://clh.io/tags/tech/</link>
       <pubDate>Mon, 19 Mar 2018 09:17:39 -0600</pubDate>
       
       <guid>http://clh.io/tags/tech/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>book review</title>
+      <link>http://clh.io/tags/book-review/</link>
+      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>http://clh.io/tags/book-review/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>distributed systems</title>
+      <link>http://clh.io/tags/distributed-systems/</link>
+      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>http://clh.io/tags/distributed-systems/</guid>
       <description></description>
     </item>
     

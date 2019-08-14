@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Book Review on CLH Consulting LLC - Cody Hanson</title>
+    <title>book review on CLH Consulting LLC - Cody Hanson</title>
     <link>http://clh.io/tags/book-review/</link>
-    <description>Recent content in Book Review on CLH Consulting LLC - Cody Hanson</description>
+    <description>Recent content in book review on CLH Consulting LLC - Cody Hanson</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 28 Jan 2018 00:00:00 +0000</lastBuildDate>
@@ -19,8 +19,7 @@
       <guid>http://clh.io/2018/01/designing-data-intensive-applications/</guid>
       <description>&lt;p&gt;Martin Kleppmann&amp;rsquo;s &lt;a href=&#34;http://dataintensive.net/&#34;&gt;Designing Data Intensive Applications&lt;/a&gt; is sure to have you
 quietly applauding on your couch, if your mind works anything the same as mine does
-(namely, assuming that everything that can go wrong will).
-&lt;/p&gt;</description>
+(namely, assuming that everything that can go wrong will).&lt;/p&gt;</description>
     </item>
     
   </channel>

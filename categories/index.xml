@@ -6,25 +6,26 @@
     <description>Recent content in Categories on CLH Consulting LLC - Cody Hanson</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
+    <lastBuildDate>Mon, 19 Mar 2018 09:17:39 -0600</lastBuildDate>
     
 	<atom:link href="http://clh.io/categories/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
-      <title>Reviews</title>
-      <link>http://clh.io/categories/reviews/</link>
-      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
-      
-      <guid>http://clh.io/categories/reviews/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Tech</title>
+      <title>tech</title>
       <link>http://clh.io/categories/tech/</link>
       <pubDate>Mon, 19 Mar 2018 09:17:39 -0600</pubDate>
       
       <guid>http://clh.io/categories/tech/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>reviews</title>
+      <link>http://clh.io/categories/reviews/</link>
+      <pubDate>Sun, 28 Jan 2018 00:00:00 +0000</pubDate>
+      
+      <guid>http://clh.io/categories/reviews/</guid>
       <description></description>
     </item>
     
